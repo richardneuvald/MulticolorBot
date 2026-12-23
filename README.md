@@ -84,4 +84,4 @@ MulticolorBot is developed by two people: **[@richardneuvald](https://github.com
 
 - 🐛 [Report a bug](../../issues/new?template=bug_report.yml)
 - 💡 [Suggest a feature](../../issues/new?template=feature_request.yml)
-- 📋 [See what others have sent in](../../issues)
+- 📋 [Follow the progress on the board](https://github.com/users/richardneuvald/projects/4)
