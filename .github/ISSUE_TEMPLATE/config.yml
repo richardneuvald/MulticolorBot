@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Commands and guides
+    url: https://multicolorbot.com/commands
+    about: Look up how a command works.

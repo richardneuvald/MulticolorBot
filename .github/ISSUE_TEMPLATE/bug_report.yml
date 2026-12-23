@@ -1,0 +1,39 @@
+name: Bug report
+description: Something in the bot, the dashboard or the website does not work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please do not post tokens, passwords or private messages, and hide other people's names in screenshots.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options: [Discord bot, Dashboard, Website, Not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead? Include the exact error message if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run /...
+        2. Click ...
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date, time and time zone help us find it in the logs.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or other details

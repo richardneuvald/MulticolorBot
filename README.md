@@ -80,4 +80,8 @@ MulticolorBot is developed by two people: **[@richardneuvald](https://github.com
 - 📖 [All commands](https://multicolorbot.com/commands) · [Setup templates](https://multicolorbot.com/templates)
 - ➕ [Add MulticolorBot to your server](https://discord.com/oauth2/authorize?client_id=829750942248599592&permissions=1375332592887&scope=bot+applications.commands)
 
-Feedback and feature ideas are welcome in [Issues](../../issues).
+## 💬 Bugs and ideas
+
+- 🐛 [Report a bug](../../issues/new?template=bug_report.yml)
+- 💡 [Suggest a feature](../../issues/new?template=feature_request.yml)
+- 📋 [See what others have sent in](../../issues)
